@@ -38,22 +38,22 @@ Total: **388,539** lines of code across **1792** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,834 · **Forks**: 1,476 · **Open issues**: 1,499 · **Contributors**: 113
+- **Stars**: 11,839 · **Forks**: 1,475 · **Open issues**: 1,500 · **Contributors**: 113
 
 ## Totals (cumulative)
 
-- **Releases**: 190 · **Merged PRs**: 1773 · **Open PRs**: 178 · **Closed issues**: 1062 · **Open issues**: 437 · **Commits**: 1945
+- **Releases**: 190 · **Merged PRs**: 1773 · **Open PRs**: 179 · **Closed issues**: 1062 · **Open issues**: 438 · **Commits**: 1945
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 28 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-29 | 51 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-30 | 72 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-01 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-03 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-08 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-10-30 | 28 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 49 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-08-31 | 70 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-02 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-04 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-09 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for hermes-web-ui lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:29:45Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:37:22Z._
