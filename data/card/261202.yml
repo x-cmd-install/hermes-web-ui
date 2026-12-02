@@ -1,0 +1,202 @@
+about:
+  description: "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web."
+  license: NOASSERTION
+  homepage: https://ekkostudio.xyz
+  head: 1692c0a
+  archived: false
+  latestVersion: "v0.8.35"
+  latestRelease: "v0.8.35"
+  latestPrerelease: "tos-test-38697303345-1"
+  collectedAt: 2026-12-02T21:58:28Z
+timeline:
+  created: 2026-04-11
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-02
+  lastRelease: 2026-12-02
+  lastPrerelease: 2026-10-15
+popularity:
+  star: 11850
+  watcher: 45
+  fork: 1481
+  release: 194
+  contributor: 113
+  pullRequest: 2402
+  issue: 1509
+language:
+  TypeScript: 15407602
+  Vue: 3761833
+  JavaScript: 633713
+  Python: 515110
+  C++: 495359
+  SCSS: 50087
+  NSIS: 9208
+  Shell: 9079
+  HTML: 5087
+  Dockerfile: 1998
+  CSS: 1383
+  PowerShell: 1137
+  CMake: 889
+totalBytes: 20892485
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 27
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last60d:
+    since: 2026-10-03
+    release: 49
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last90d:
+    since: 2026-09-03
+    release: 69
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last180d:
+    since: 2026-06-05
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last360d:
+    since: 2025-12-07
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last720d:
+    since: 2024-12-12
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+total:
+  release: 194
+  mergedPR: 1788
+  openPR: 182
+  closedIssue: 1064
+  openIssue: 445
+  commit: 1960
+---
+path: /home/runner/.x-repo/github.com/EKKOLearnAI/hermes-web-ui
+collectedAt: 2026-12-02T21:58:47Z
+loc:
+  TypeScript:
+    code: 294738
+    comments: 5568
+    blanks: 19790
+    files: 1663
+  Json:
+    code: 55193
+    comments: 0
+    blanks: 2
+    files: 39
+  Cpp:
+    code: 12372
+    comments: 4
+    blanks: 940
+    files: 2
+  JavaScript:
+    code: 11862
+    comments: 248
+    blanks: 760
+    files: 83
+  Python:
+    code: 10924
+    comments: 243
+    blanks: 1388
+    files: 48
+  Vue:
+    code: 10078
+    comments: 52
+    blanks: 818
+    files: 290
+  Sass:
+    code: 1233
+    comments: 101
+    blanks: 192
+    files: 14
+  Sh:
+    code: 224
+    comments: 4
+    blanks: 50
+    files: 4
+  Yaml:
+    code: 141
+    comments: 15
+    blanks: 12
+    files: 2
+  Svg:
+    code: 77
+    comments: 1
+    blanks: 0
+    files: 10
+  Dockerfile:
+    code: 46
+    comments: 3
+    blanks: 12
+    files: 1
+  Html:
+    code: 45
+    comments: 1
+    blanks: 4
+    files: 2
+  Css:
+    code: 44
+    comments: 2
+    blanks: 6
+    files: 1
+  Pan:
+    code: 41
+    comments: 6
+    blanks: 10
+    files: 2
+  Ini:
+    code: 38
+    comments: 0
+    blanks: 0
+    files: 2
+  CMake:
+    code: 17
+    comments: 0
+    blanks: 1
+    files: 1
+  PowerShell:
+    code: 17
+    comments: 2
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 23150
+    blanks: 6285
+    files: 188
+  Text:
+    code: 0
+    comments: 980
+    blanks: 0
+    files: 3
+total:
+  code: 480893
+  comments: 30929
+  blanks: 38633
+  files: 2356
+---
+
+---
