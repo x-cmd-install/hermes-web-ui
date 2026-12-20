@@ -14,11 +14,11 @@ x install hermes-web-ui
 
 ## 代码洞察
 
-合计: **419,675** 行代码（覆盖前 5 种语言、共 **1952** 个文件）。
+合计: **419,725** 行代码（覆盖前 5 种语言、共 **1954** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| TypeScript | 314,618 | 5,999 | 20,864 | 1774 |
+| TypeScript | 314,668 | 6,007 | 20,874 | 1776 |
 | Json | 55,950 | 0 | 2 | 41 |
 | JavaScript | 12,481 | 270 | 786 | 86 |
 | Cpp | 12,372 | 4 | 940 | 2 |
@@ -38,50 +38,50 @@ x install hermes-web-ui
 
 ## 流行度
 
-- **Star**: 12,032 · **Fork**: 1,486 · **开放 issue**: 1,544 · **贡献者**: 116
+- **Star**: 12,040 · **Fork**: 1,486 · **开放 issue**: 1,550 · **贡献者**: 117
 
 ## 累计统计
 
-- **发布数**: 209 · **已合并 PR**: 1870 · **开放 PR**: 172 · **已关闭 issue**: 1085 · **开放 issue**: 459 · **提交数**: 2042
+- **发布数**: 209 · **已合并 PR**: 1871 · **开放 PR**: 171 · **已关闭 issue**: 1086 · **开放 issue**: 464 · **提交数**: 2043
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 23 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-20 | 49 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-20 | 72 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-22 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-24 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-29 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-20 | 23 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 48 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-21 | 72 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-23 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-25 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-30 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [Ekko.Studio-0.8.46-amd64.deb](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/Ekko.Studio-0.8.46-amd64.deb) | 241.9 MiB | `other` |
-| [Ekko.Studio-0.8.46-arm64.AppImage](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/Ekko.Studio-0.8.46-arm64.AppImage) | 308.5 MiB | `other` |
-| [Ekko.Studio-0.8.46-arm64.dmg](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/Ekko.Studio-0.8.46-arm64.dmg) | 321.4 MiB | `other` |
-| [Ekko.Studio-0.8.46-arm64.dmg.blockmap](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/Ekko.Studio-0.8.46-arm64.dmg.blockmap) | 338.4 KiB | `other` |
-| [Ekko.Studio-0.8.46-arm64.exe](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/Ekko.Studio-0.8.46-arm64.exe) | 241.7 MiB | `other` |
-| [Ekko.Studio-0.8.46-arm64.exe.blockmap](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/Ekko.Studio-0.8.46-arm64.exe.blockmap) | 254.9 KiB | `other` |
-| [Ekko.Studio-0.8.46-arm64.zip](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/Ekko.Studio-0.8.46-arm64.zip) | 323.0 MiB | `other` |
-| [Ekko.Studio-0.8.46-arm64.zip.blockmap](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/Ekko.Studio-0.8.46-arm64.zip.blockmap) | 333.3 KiB | `other` |
-| [Ekko.Studio-0.8.46-x64.dmg](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/Ekko.Studio-0.8.46-x64.dmg) | 328.7 MiB | `other` |
-| [Ekko.Studio-0.8.46-x64.dmg.blockmap](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/Ekko.Studio-0.8.46-x64.dmg.blockmap) | 349.0 KiB | `other` |
-| [Ekko.Studio-0.8.46-x64.exe](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/Ekko.Studio-0.8.46-x64.exe) | 251.7 MiB | `other` |
-| [Ekko.Studio-0.8.46-x64.exe.blockmap](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/Ekko.Studio-0.8.46-x64.exe.blockmap) | 266.3 KiB | `other` |
-| [Ekko.Studio-0.8.46-x64.zip](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/Ekko.Studio-0.8.46-x64.zip) | 330.3 MiB | `other` |
-| [Ekko.Studio-0.8.46-x64.zip.blockmap](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/Ekko.Studio-0.8.46-x64.zip.blockmap) | 342.4 KiB | `other` |
-| [Ekko.Studio-0.8.46-x86_64.AppImage](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/Ekko.Studio-0.8.46-x86_64.AppImage) | 305.8 MiB | `other` |
-| [hermes-web-ui-0.8.46.json](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/hermes-web-ui-0.8.46.json) | 254 B | `other` |
-| [hermes-web-ui-0.8.46.tar.gz](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/hermes-web-ui-0.8.46.tar.gz) | 204.9 MiB | `native/unknown` |
-| [hermes-web-ui-0.8.46.tar.gz.sha256](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/hermes-web-ui-0.8.46.tar.gz.sha256) | 94 B | `other` |
-| [latest-arm64.yml](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/latest-arm64.yml) | 354 B | `other` |
-| [latest-linux-arm64.yml](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/latest-linux-arm64.yml) | 389 B | `native/linux/arm64` |
-| [latest-linux.yml](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/latest-linux.yml) | 391 B | `other` |
-| [latest-mac.yml](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/latest-mac.yml) | 827 B | `other` |
-| [latest.yml](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.46/latest.yml) | 350 B | `other` |
+| [Ekko.Studio-0.8.47-amd64.deb](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/Ekko.Studio-0.8.47-amd64.deb) | 242.0 MiB | `other` |
+| [Ekko.Studio-0.8.47-arm64.AppImage](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/Ekko.Studio-0.8.47-arm64.AppImage) | 308.5 MiB | `other` |
+| [Ekko.Studio-0.8.47-arm64.dmg](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/Ekko.Studio-0.8.47-arm64.dmg) | 321.5 MiB | `other` |
+| [Ekko.Studio-0.8.47-arm64.dmg.blockmap](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/Ekko.Studio-0.8.47-arm64.dmg.blockmap) | 340.4 KiB | `other` |
+| [Ekko.Studio-0.8.47-arm64.exe](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/Ekko.Studio-0.8.47-arm64.exe) | 241.7 MiB | `other` |
+| [Ekko.Studio-0.8.47-arm64.exe.blockmap](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/Ekko.Studio-0.8.47-arm64.exe.blockmap) | 255.0 KiB | `other` |
+| [Ekko.Studio-0.8.47-arm64.zip](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/Ekko.Studio-0.8.47-arm64.zip) | 323.0 MiB | `other` |
+| [Ekko.Studio-0.8.47-arm64.zip.blockmap](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/Ekko.Studio-0.8.47-arm64.zip.blockmap) | 333.4 KiB | `other` |
+| [Ekko.Studio-0.8.47-x64.dmg](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/Ekko.Studio-0.8.47-x64.dmg) | 328.7 MiB | `other` |
+| [Ekko.Studio-0.8.47-x64.dmg.blockmap](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/Ekko.Studio-0.8.47-x64.dmg.blockmap) | 348.6 KiB | `other` |
+| [Ekko.Studio-0.8.47-x64.exe](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/Ekko.Studio-0.8.47-x64.exe) | 251.8 MiB | `other` |
+| [Ekko.Studio-0.8.47-x64.exe.blockmap](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/Ekko.Studio-0.8.47-x64.exe.blockmap) | 266.0 KiB | `other` |
+| [Ekko.Studio-0.8.47-x64.zip](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/Ekko.Studio-0.8.47-x64.zip) | 330.4 MiB | `other` |
+| [Ekko.Studio-0.8.47-x64.zip.blockmap](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/Ekko.Studio-0.8.47-x64.zip.blockmap) | 342.1 KiB | `other` |
+| [Ekko.Studio-0.8.47-x86_64.AppImage](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/Ekko.Studio-0.8.47-x86_64.AppImage) | 305.8 MiB | `other` |
+| [hermes-web-ui-0.8.47.json](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/hermes-web-ui-0.8.47.json) | 254 B | `other` |
+| [hermes-web-ui-0.8.47.tar.gz](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/hermes-web-ui-0.8.47.tar.gz) | 204.9 MiB | `native/unknown` |
+| [hermes-web-ui-0.8.47.tar.gz.sha256](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/hermes-web-ui-0.8.47.tar.gz.sha256) | 94 B | `other` |
+| [latest-arm64.yml](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/latest-arm64.yml) | 354 B | `other` |
+| [latest-linux-arm64.yml](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/latest-linux-arm64.yml) | 389 B | `native/linux/arm64` |
+| [latest-linux.yml](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/latest-linux.yml) | 391 B | `other` |
+| [latest-mac.yml](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/latest-mac.yml) | 827 B | `other` |
+| [latest.yml](https://github.com/EKKOLearnAI/hermes-web-ui/releases/download/v0.8.47/latest.yml) | 350 B | `other` |
 
 ## 改进这些数据
 
@@ -92,4 +92,4 @@ hermes-web-ui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T05:41:14Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T05:38:10Z._
