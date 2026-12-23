@@ -14,11 +14,11 @@ x install hermes-web-ui
 
 ## Code insight
 
-Total: **421,216** lines of code across **1962** files in the top 5 languages.
+Total: **421,975** lines of code across **1968** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 316,167 | 6,024 | 20,959 | 1784 |
+| TypeScript | 316,886 | 6,036 | 20,989 | 1790 |
 | Json | 55,942 | 0 | 2 | 41 |
 | JavaScript | 12,481 | 270 | 786 | 86 |
 | Cpp | 12,372 | 4 | 940 | 2 |
@@ -38,22 +38,22 @@ Total: **421,216** lines of code across **1962** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 12,064 · **Forks**: 1,491 · **Open issues**: 1,558 · **Contributors**: 118
+- **Stars**: 12,072 · **Forks**: 1,493 · **Open issues**: 1,558 · **Contributors**: 118
 
 ## Totals (cumulative)
 
-- **Releases**: 210 · **Merged PRs**: 1877 · **Open PRs**: 173 · **Closed issues**: 1088 · **Open issues**: 470 · **Commits**: 2049
+- **Releases**: 210 · **Merged PRs**: 1879 · **Open PRs**: 174 · **Closed issues**: 1088 · **Open issues**: 470 · **Commits**: 2051
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 22 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 49 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-23 | 72 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-25 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-27 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-01 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-23 | 22 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 48 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-24 | 72 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-26 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-28 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-02 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for hermes-web-ui lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:29:11Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:48:43Z._
