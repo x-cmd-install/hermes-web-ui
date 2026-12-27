@@ -14,15 +14,15 @@ x install hermes-web-ui
 
 ## Code insight
 
-Total: **424,354** lines of code across **1993** files in the top 5 languages.
+Total: **424,767** lines of code across **1995** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 319,178 | 6,086 | 21,116 | 1815 |
+| TypeScript | 319,469 | 6,099 | 21,165 | 1816 |
 | Json | 56,019 | 0 | 2 | 41 |
 | JavaScript | 12,482 | 270 | 786 | 86 |
 | Cpp | 12,372 | 4 | 940 | 2 |
-| Python | 11,106 | 248 | 1,419 | 49 |
+| Python | 11,228 | 249 | 1,455 | 50 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **424,354** lines of code across **1993** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.8.49` (2026-12-25)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-27
 - **Assets in release**: 23
 
 ## Popularity
 
-- **Stars**: 12,145 · **Forks**: 1,500 · **Open issues**: 1,566 · **Contributors**: 120
+- **Stars**: 12,151 · **Forks**: 1,505 · **Open issues**: 1,568 · **Contributors**: 122
 
 ## Totals (cumulative)
 
-- **Releases**: 212 · **Merged PRs**: 1892 · **Open PRs**: 174 · **Closed issues**: 1092 · **Open issues**: 474 · **Commits**: 2064
+- **Releases**: 212 · **Merged PRs**: 1894 · **Open PRs**: 177 · **Closed issues**: 1094 · **Open issues**: 474 · **Commits**: 2066
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 23 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-27 | 50 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-27 | 74 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-29 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-31 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-05 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-27 | 22 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-28 | 50 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-28 | 74 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-30 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-01 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-06 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for hermes-web-ui lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:31:16Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:21:13Z._
