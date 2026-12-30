@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 253812300,
       "digest": "sha256:06d46c16f22e286f4eaa3531101d8952ee93c67aa905b12691e52cccd7c5af76",
-      "download_count": 19,
+      "download_count": 32,
       "created_at": "2026-12-28T12:43:31Z",
       "updated_at": "2026-12-28T12:43:40Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/Ekko.Studio-0.8.50-amd64.deb"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 323704927,
       "digest": "sha256:81bb4799b35e014145d3c6d0092717d106cce9653a836276d78e6e39fea77db6",
-      "download_count": 13,
+      "download_count": 24,
       "created_at": "2026-12-28T12:42:52Z",
       "updated_at": "2026-12-28T12:43:14Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/Ekko.Studio-0.8.50-arm64.AppImage"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 337230826,
       "digest": "sha256:94f73370e5f884578d45b34f926a730dda01b76dc26dcf966b8aa8296c05ec59",
-      "download_count": 34,
+      "download_count": 71,
       "created_at": "2026-12-28T12:50:14Z",
       "updated_at": "2026-12-28T12:50:43Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/Ekko.Studio-0.8.50-arm64.dmg"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 348277,
       "digest": "sha256:d55a9b30eda0ee1244b1369b560c7d412deb0f9f963c74a5de54a5f777611a37",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-28T12:50:14Z",
       "updated_at": "2026-12-28T12:50:15Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/Ekko.Studio-0.8.50-arm64.dmg.blockmap"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 253587109,
       "digest": "sha256:4798262ff1b9d3bbac4f2ea9eef3ca5def594fc2a6ac907c02023984bff814ae",
-      "download_count": 9,
+      "download_count": 24,
       "created_at": "2026-12-28T12:48:40Z",
       "updated_at": "2026-12-28T12:49:56Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/Ekko.Studio-0.8.50-arm64.exe"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 261218,
       "digest": "sha256:831c711c554d28f1cce728c61c76310d0a6e05023366cf658ac6c18804345835",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-28T12:48:40Z",
       "updated_at": "2026-12-28T12:48:40Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/Ekko.Studio-0.8.50-arm64.exe.blockmap"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 338893131,
       "digest": "sha256:f21bd970855a1fcd417807d5af0c03c98549b4d42fb88d55df62a2d9e057d543",
-      "download_count": 75,
+      "download_count": 149,
       "created_at": "2026-12-28T12:50:14Z",
       "updated_at": "2026-12-28T12:50:48Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/Ekko.Studio-0.8.50-arm64.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 341366,
       "digest": "sha256:1f530f74f32b1ca766ce0009eaa71be3fe02f7ae9eb3e6b25526664facff1c37",
-      "download_count": 46,
+      "download_count": 100,
       "created_at": "2026-12-28T12:50:14Z",
       "updated_at": "2026-12-28T12:50:14Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/Ekko.Studio-0.8.50-arm64.zip.blockmap"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 344939942,
       "digest": "sha256:67d7d236fca95013f0b7167e09be58174a6456da8070ca38ab4f1f175944884d",
-      "download_count": 11,
+      "download_count": 27,
       "created_at": "2026-12-28T12:56:54Z",
       "updated_at": "2026-12-28T12:57:38Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/Ekko.Studio-0.8.50-x64.dmg"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 264146221,
       "digest": "sha256:c3b8bc5b8574f519d7ee547e19ec051989537faba261e31f388c64d405663fce",
-      "download_count": 553,
+      "download_count": 1040,
       "created_at": "2026-12-28T12:46:51Z",
       "updated_at": "2026-12-28T12:48:42Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/Ekko.Studio-0.8.50-x64.exe"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 272495,
       "digest": "sha256:e46e235df391ab34cffe1991047870c1074367ca741ea6f81f04023402373951",
-      "download_count": 297,
+      "download_count": 626,
       "created_at": "2026-12-28T12:46:51Z",
       "updated_at": "2026-12-28T12:46:52Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/Ekko.Studio-0.8.50-x64.exe.blockmap"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 346630077,
       "digest": "sha256:1ab89f1362d8421c575aaf5a38ec4d0dcbe1dae3fd3ef538f51147810470f402",
-      "download_count": 29,
+      "download_count": 62,
       "created_at": "2026-12-28T12:56:54Z",
       "updated_at": "2026-12-28T12:57:39Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/Ekko.Studio-0.8.50-x64.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 351241,
       "digest": "sha256:b1c8368c898e5f26add85820c647a946de401ab0c1fc6148f42fe492a4a8a68c",
-      "download_count": 15,
+      "download_count": 22,
       "created_at": "2026-12-28T12:56:54Z",
       "updated_at": "2026-12-28T12:56:55Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/Ekko.Studio-0.8.50-x64.zip.blockmap"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 320858420,
       "digest": "sha256:c7de0b63d2356212799707f42ad48748ea87e0833a379747a7293f2f6456a156",
-      "download_count": 12,
+      "download_count": 30,
       "created_at": "2026-12-28T12:43:31Z",
       "updated_at": "2026-12-28T12:43:54Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/Ekko.Studio-0.8.50-x86_64.AppImage"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 254,
       "digest": "sha256:80ac4fafc2b2b5ba1d42c3463edf25a6e82f6da1bc1b60367c399449363520cb",
-      "download_count": 8,
+      "download_count": 15,
       "created_at": "2026-12-28T12:41:14Z",
       "updated_at": "2026-12-28T12:41:14Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/hermes-web-ui-0.8.50.json"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 215098041,
       "digest": "sha256:461fd9213e2a1a29a66e11fa790cc0af63d2b741a7fd0ce3569e989fb09d7b2d",
-      "download_count": 32,
+      "download_count": 56,
       "created_at": "2026-12-28T12:41:14Z",
       "updated_at": "2026-12-28T12:41:32Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/hermes-web-ui-0.8.50.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 94,
       "digest": "sha256:ac9d3e901d6721c02c2f49fdc1243fb86f0f204eaff04a7551925c559b7d1fd0",
-      "download_count": 8,
+      "download_count": 14,
       "created_at": "2026-12-28T12:41:14Z",
       "updated_at": "2026-12-28T12:41:14Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/hermes-web-ui-0.8.50.tar.gz.sha256"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 389,
       "digest": "sha256:be5a0a1229f27a0a0f2e4681f274e4d5b1fbc5010d03e2aea50e801f7c16add9",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-28T12:42:52Z",
       "updated_at": "2026-12-28T12:42:52Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/latest-linux-arm64.yml"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 391,
       "digest": "sha256:2e47ffcbb706a49dd7387f12e31294af2554d0e30cf33b3188b9f3f23284a5aa",
-      "download_count": 50,
+      "download_count": 109,
       "created_at": "2026-12-28T12:43:31Z",
       "updated_at": "2026-12-28T12:43:32Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/latest-linux.yml"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 827,
       "digest": "sha256:b2baeabf9c5cf29de9d760c39cc576a785dc0b9e353d06fab6abb7031c24f739",
-      "download_count": 481,
+      "download_count": 1031,
       "created_at": "2026-12-28T12:58:34Z",
       "updated_at": "2026-12-28T12:58:35Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/latest-mac.yml"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 350,
       "digest": "sha256:c944b1388e170a550878f539c67616acb2049be2594c7f4e374b1161ae96451d",
-      "download_count": 1345,
+      "download_count": 3119,
       "created_at": "2026-12-28T12:46:51Z",
       "updated_at": "2026-12-28T12:46:52Z",
       "browser_download_url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/latest.yml"
